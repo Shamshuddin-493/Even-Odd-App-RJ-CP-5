@@ -1,0 +1,57 @@
+/* Container styling */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f0f0f0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+div {
+  background: linear-gradient(to bottom, #f77f9c, #b1e5fc);
+  padding: 50px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+/* Heading */
+h1 {
+  font-size: 36px;
+  color: #0f172a;
+  margin-bottom: 20px;
+}
+
+/* Even/Odd Text */
+p {
+  font-size: 20px;
+  color: #1e293b;
+  margin: 10px 0;
+}
+
+/* Button styling */
+button {
+  background-color: white;
+  color: #0f172a;
+  padding: 10px 20px;
+  font-size: 16px;
+  font-weight: bold;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.15);
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #e2e8f0;
+}
+
+/* Note text */
+p:last-child {
+  font-size: 12px;
+  color: #334155;
+  margin-top: 20px;
+}
